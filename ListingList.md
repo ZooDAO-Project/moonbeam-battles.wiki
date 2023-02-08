@@ -1,4 +1,4 @@
-ListingList is contract associated with list of eligible nft collections, royalte for these collections, and ve-model.
+#### ListingList is contract associated with list of eligible nft collections, royalte for these collections, and ve-model.
 
 ```
 function allowNewContractForStaking(address collection, address _royalteRecipient) external onlyOwner
