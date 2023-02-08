@@ -1,5 +1,5 @@
 #### BaseZooFunctions is a contract for some core arena features, which are able to be changed in future.
-At this moment, this contract mostly associated with random generation and last minute sniping guard(vote multiplier).
+#### At this moment, this contract mostly associated with random generation and last minute sniping guard(vote multiplier).
 
 ```
 function resetRandom() external onlyArena
