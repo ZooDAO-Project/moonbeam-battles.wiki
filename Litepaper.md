@@ -1,0 +1,1 @@
+[Litepaper](https://zoodao.com/docs/ZooDAO-Litepaper.pdf)
