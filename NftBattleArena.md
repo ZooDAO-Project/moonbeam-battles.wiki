@@ -1,5 +1,9 @@
+
 ##### NftBattleArena is time-based cyclic contracts with five stages in each season.
 ##### NftBattleArena contract represents core arena logics, like stages, staking, voting, pairing and choosing winner.
+
+
+![1123123](https://user-images.githubusercontent.com/99299061/219376532-1e7adc4c-7eb1-47ce-8b2d-04502d3f4f01.jpg)
 
 1. **`1st stage: Staking and unstaking of nfts, claiming rewards from previous seasons, withdrawing dai/frax and zoo.`**
 2. **`2nd stage: Voting for nft with dai/frax, adding additional dai/frax, recomputeDaiVotes.`**
