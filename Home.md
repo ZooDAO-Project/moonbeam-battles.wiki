@@ -24,25 +24,25 @@
 * 4th stage: Boosting\voting for nft with Zoo.
 * 5th stage: Random request and Choosing winners in pair.
 
-#### ListingList contract associated with ve-model and list of eligible projects for battles.
+ListingList contract associated with ve-model and list of eligible projects for battles.
 * This contract contains logics about adding and removing from eligible projects, also sets royalte recipient address,
 * And contains voting for ve-model weight functions.
 
-##### NftStakingPosition contract associated with staker user functions.
+NftStakingPosition contract associated with staker user functions.
 * Also holds zoo tokens for incentive rewards for staker.
 
-##### NftVotingPosition contract associated with voter user functions.
+NftVotingPosition contract associated with voter user functions.
 * Also holds zoo tokens for incentive rewards for voter.
 
-##### BaseZooFunctions additional contract with some functions for battles. 
+BaseZooFunctions additional contract with some functions for battles. 
 * This contract holds link tokens for chainlinkVRF and implement random for battles with\or without chainlinkVRF.
 
-##### ZooGovernance connects battles with functions contract.
+ZooGovernance connects battles with functions contract.
 * Allows to connect battles with new functions contract to change some play rules if needed.
 
-##### xZoo Contract for staking Zoo tokens for % of yield generated in battles.
+xZoo Contract for staking Zoo tokens for % of yield generated in battles.
 
-##### JackPot contract for apply for a lottery for % of yield generated in battles.
+JackPot contract for apply for a lottery for % of yield generated in battles.
 * Voting and staking positions in battles can be staked to apply for a lottery.
 
 
