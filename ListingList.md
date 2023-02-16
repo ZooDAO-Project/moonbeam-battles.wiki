@@ -1,4 +1,8 @@
+
 #### ListingList is contract associated with list of eligible nft collections, royalte for these collections, and ve-model.
+
+
+![33333](https://user-images.githubusercontent.com/99299061/219376311-c2d624bd-c5ea-47d7-8c3f-e85d4e18ae42.jpg)
 
 ```
 function allowNewContractForStaking(address collection, address _royalteRecipient) external onlyOwner
