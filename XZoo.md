@@ -1,4 +1,12 @@
 #### XZoo is a contract for staking zoo for aditional rewards.
+
+## Users staking $ZOO tokens in the dApp can earn xZOO, entitling the user to a share of the yield generated in all NFT Battles
+
+## ZOO is generated for as long as ZOO tokens are staked in the dApp 
+
+## ZOO holders staking ZOO for their share of the xZOO pool secure 1.5% of the yield generated across all ongoing NFT Battles
+ 
+
 ```
 /// @notice Function to set arena address.
 function setNftBattleArena(address payable _nftBattleArena) external
